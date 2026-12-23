@@ -29,6 +29,18 @@ It comes from studying the best educational tech channels frame by frame (LevelU
 
 Examples: teal `#04121a #0d4a5c #0f8a94 #28c3b2 #a4f0dc`, violet `#0c0618 #35177a #6a35d9 #9b6bff #d9c6ff`, blue `#030b1f #123a9c #1f5ae0 #3f8cff #a9d2ff`, forest `#06120c #14512f #1f8a4c #49c274 #c4f2cf`.
 
+### Ready-made: orange
+
+The warm orange look. Use it exactly as written when the user asks for "the orange palette" or "orange"; replace the whole palette line in `trailer.json`:
+
+```
+"palette": {"dark": "#150705", "deep": "#8f3412", "mid": "#d9541c", "warm": "#ff8a3c", "light": "#ffa561", "letter": "#ffb23c", "key": "#ff9350"},
+```
+
+Main text white `#ffffff`, text on light pills dark brown `#3a1608`. No blue, teal or purple anywhere.
+
+**The teal in `examples/trailer.json` is only an example.** When the user gives colours, those replace it before anything is rendered, and stay fixed for the whole trailer.
+
 ## Captions
 
 Bottom centre, one line, 3-7 words, whole words appearing as they are said, only the 1-2 key words bold and coloured. Capital letter only where a sentence starts. No captions on a graphic that already shows the words. Never a letter-by-letter typewriter, never a cursor.
