@@ -22,7 +22,7 @@ Use the glass-trailer skill to edit a trailer for me. Read its SKILL.md first an
 My files: [folder with the camera files, one per speaker if possible]
 What it is: [podcast episode / course / talk], about [topic]
 Names, spelled correctly: [host], [guest]
-My colours: [brand colours, website or logo]
+My colours: [brand colours, website or logo, or "the orange palette"]
 Length: [about 60 seconds]
 Trailers I like: [links, or "none"]
 
@@ -35,6 +35,22 @@ How I want you to work:
 - Show me 3-4 finished pictures before you render everything.
 - Check every cut, caption and sound yourself before you give it to me, and tell me what you could not check.
 ```
+
+## The orange palette
+
+Want the warm orange look? Write "the orange palette" at **My colours**. These are the exact codes:
+
+| Name | Code | Used for |
+|---|---|---|
+| dark | `#150705` | dark corners of the background |
+| deep | `#8f3412` | background |
+| mid | `#d9541c` | main orange, background |
+| warm | `#ff8a3c` | bright orange, background and glow |
+| light | `#ffa561` | soft peach, background, card edges, lines |
+| letter | `#ffb23c` | big letters light up from this to white |
+| key | `#ff9350` | key words in captions |
+
+Already have the skill? Install it again from this page to get this palette, or paste the codes into Claude.
 
 ## Good to know
 
