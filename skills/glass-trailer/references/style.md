@@ -40,13 +40,16 @@ Bottom centre, one line, 3-7 words, whole words appearing as they are said, only
 - Every visible event gets a small sound: letters, a card landing, a light sweep, a key word, a line drawing, a result. Soft, many, never louder than the voice.
 
 ## Music and sound design, the full method
-1. **Music is cut to the story**, not laid under it. Map the track first (loudness curve + list of its big hits), then line up its hits with the 4-6 biggest picture moments. Join sections in its own silences or under an impact.
-2. **Arc:** tension with single hits at the start, a climb through the proof, almost nothing under the most personal line, the fullest section near the end, everything stops 0.3-0.4 s before the punchline, two or three final blows.
-3. **Intense classical works very well** and real recordings are free: Musopen collection on archive.org (public domain), US military orchestras (public domain), Wikimedia Commons (read each licence: avoid NC, credit CC BY). Beethoven Coriolan and Egmont, Vivaldi Winter and Summer, Grieg Mountain King. Save the licence link. Automatic claims can still happen: keep the proof.
-4. **Dip the orchestra under each word**, its middle range (350-5000 Hz) more than bass and treble, and let it come back up in every gap.
-5. **Three sizes of impact.** Four or five heroes only (sub drop + body + crack + air, with a reversed swell before), some medium, the rest tiny. The deepest sub only on heroes, or the low end turns to mud. Booms must not be louder than the music.
-6. **Small sounds are tuned** to the key of the music, move left-right with the picture, get brighter as things speed up, and share one hall reverb with the orchestra.
-7. Not every movement needs a sound. Remove any that you would only notice as noise.
+Rejected on the way: 60 effects of 15 kinds (messy, loud), 14 barely audible ones (nothing there), 40 effects from 6 repeated sounds (whoosh spam). Measured in the reference for this style: about 8 distinct sounds a minute, nearly all different, 13-20 dB under the voice, most graphics silent.
+1. **Every effect sounds like the thing on screen.** Highlight = marker, pen, pencil or paper, a different one each time. Ring or bar filling = a rising loading tone. Chat bubble = a very light pop. Text lines appearing = a soft flutter. A drawn line = a soft harp or glass tone in the key of the music, not airy noise. A list getting longer = paper sliding faster. A card = card slide and snap. No mouse clicks. Key words get a low note, the title a glassy shimmer, the punchline a riser, silence and one impact. About 30 in a minute, start on the exact frame, nothing over shots of a person talking unless something appears.
+2. **At most one or two whooshes in the whole trailer.** No ticking for numbers or captions. Change the length or pitch a little each time a sound returns.
+3. **Tonal sounds in the key of the music,** about 3-8 dB under the voice with the bass included (7-14 was too soft to notice). Check them above 200 Hz too: a hit that is only deep bass disappears on small speakers.
+4. **Music 16-18 dB under the voice while someone talks, and steady.** Dip once per sentence, slowly. Never word by word: that pumps and sounds unclear.
+5. **One continuous track** with a clear build, a drop under the most personal line, a full return, a dead stop before the punchline and one last chord that is no louder than the music before it. Do not stitch a track from many pieces.
+6. **Driving, intense, clean:** fast repeating strings, dark piano or solo violin. Old orchestra recordings sounded unclear.
+7. **Generating the track** (for example ElevenLabs Music) lets you ask for the exact seconds: name the tempo, key, instruments, when to build, drop, stop and end, and "leave the middle register open for a speaking voice". Then shift the whole track so its accents land on the picture, and join only on the beat.
+8. Nothing at all plays under a one-word punchline.
+9. Offer 2-3 different tracks on the same picture and let the person choose.
 
 ## Learning from a reference
 
