@@ -1,0 +1,15 @@
+{
+  "frame_fps": 24,
+  "palette": {"dark": "#04121a", "deep": "#0d4a5c", "mid": "#0f8a94", "warm": "#28c3b2", "light": "#a4f0dc", "letter": "#ffd166", "key": "#5fe6cf"},
+  "speakers": {
+    "A": {"name": "Host Name", "video": "raw/host.mp4"},
+    "B": {"name": "Guest Name", "video": "raw/guest.mp4"}
+  },
+  "bites": [
+    {"id": "open", "spk": "B", "ranges": [[10.0, 14.2]], "gap": 0.5},
+    {"id": "react", "spk": "A", "ranges": [[15.1, 16.8]], "gap": 0.3, "both": true}
+  ],
+  "tail": 4.3,
+  "music": {"file": "", "start": 0, "gain": 0, "hush": ""},
+  "sfx_gain": 0
+}
